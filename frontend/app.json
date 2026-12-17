@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "FixMate AI",
+    "slug": "fixmate-ai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.fixmate.ai",
+      "adaptiveIcon": {
+        "backgroundColor": "#101C3D"
+      },
+      "usesCleartextTraffic": true
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
